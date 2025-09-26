@@ -1,0 +1,57 @@
+<html>
+
+<head>
+    <title>Request page </title>
+    <style>
+        body {
+            font-family: cursive;
+            background-color: #95b9d9;
+        }
+        
+        button {
+            background-color: #a94d50;
+            border: none;
+            border-radius: 20px;
+            color: white;
+            padding: 20px 30px;
+            text-align: center;
+            text-decoration: none;
+            display: inline-block;
+            font-size: 16px;
+            margin: 20px 0;
+            cursor: pointer;
+        }
+    </style>
+</head>
+
+<body>
+    <center>
+        <h1>Application for installing recommended book.</h1>
+        <form>
+            <label for="fname">Student name :</label>
+            <input type="text" id="fname" name="fname"><br><br>
+            <label for="ENumber">Enrollment number :</label>
+            <input type="text" id="ENumber" name="ENumber"><br><br>
+            <label for="branch">Branch :</label>
+            <input type="text" id="branch" name="branch"><br><br>
+            <label for="course">Course :</label>
+            <input type="text" id="course" name="course"><br><br>
+            <label for="sugges">Enter subject of the book :</label>
+            <input type="text" id="sugges" name="sugges"><br><br>
+            <label for="book">Enter the name of the book :</label>
+            <input type="text" id="book" name="book"><br><br>
+            <label for="edition">Enter the edition of the book :</label>
+            <input type="text" id="edition" name="edition"><br><br>
+            <label for="author">Enter the name of the Author :</label>
+            <input type="text" id="author" name="author"><br><br>
+            <button onclick="showalert()">Submit</button>
+            <script>
+                function showalert() {
+                    alert('Your responsive has been saved')
+                }
+            </script>
+        </form>
+    </center>
+</body>
+
+</html>
